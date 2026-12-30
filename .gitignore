@@ -1,0 +1,12 @@
+*
+!*/
+!.gitignore
+!*.md
+!*.csv
+!*.txt
+.DS_Store
+**/原片/
+**/逐字稿/
+**/制作/
+**/node_modules/
+**/.env*
